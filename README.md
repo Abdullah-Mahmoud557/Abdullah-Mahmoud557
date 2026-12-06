@@ -9,7 +9,7 @@
 </p>
 
 - 🎓 Final-year Software Engineering @ German International University, Cairo
-- 🔭 Working on my thesis: how **LLM coding agents** behave with co-loaded skills
+- 🔭 Working on my thesis: how **LLM agents** behave with co-loaded skills
 - 💼 **Open to internships** and junior software engineering roles
 - 🏆 ECPC national finalist · 500+ problems solved
 - 💬 Ask me about NestJS, Kafka, microservices, or competitive programming
