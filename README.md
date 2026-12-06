@@ -1,32 +1,29 @@
-## Hi, I'm Abdullah Mahmoud 👋
+<h1 align="center">Hi 👋, I'm Abdullah Mahmoud</h1>
+<h3 align="center">Backend Engineer · Distributed Systems · LLM Agents</h3>
 
-Backend-focused software engineer and final-year **B.Sc. Software Engineering** student at the German International University in Cairo (graduating July 2027).
-I build APIs and distributed systems with **Node.js, NestJS and TypeScript**, and my bachelor thesis studies how **LLM coding agents** behave when several skills are loaded at once.
+<p align="center">
+  <a href="https://www.linkedin.com/in/abdullah-msalama"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://abdullahporto.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="mailto:abdullahmahmoud5577@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://codeforces.com/profile/Abdullah-Mahmoud"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
+</p>
 
-🔎 **Open to:** a 5-month software engineering internship starting February 2027 (remote or on-site), and junior backend / full-stack roles.
-
-### 🚀 Featured projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**StudyBuddy**](https://github.com/MahmoudGhoraba/StudyBuddy) | 7 microservices behind an Apollo GraphQL gateway with Kafka messaging. An O(n²)→O(n log n) matching rewrite cut computation by 99%; real-time chat with read receipts. *(team project)* | NestJS · GraphQL · Kafka · Docker · Prisma · Socket.io |
-| [**ARCANA, HR Engine**](https://github.com/The-United-Legend-Tech-Group/Arcana) | Domain-driven HR system: an automated payroll module across 9+ financial components with fine-grained RBAC, plus admin-only backup and recovery. *(team project)* | NestJS · Next.js · TypeScript · MongoDB |
-| [**MS-COCO Image Captioning**](https://github.com/Abdullah-Mahmoud557/MS-COCO-Image-Captioning) | ResNet50 encoder and GRU decoder with beam search, trained on a 41K-image MS-COCO subset. | Python · TensorFlow · Keras |
-| [**Wanderly**](https://github.com/MahmoudGhoraba/Wanderly) | Cross-platform travel app with map search, geolocation alerts and a Gemini-powered AI guide. *(team project)* | Flutter · Firebase · Gemini API |
-| [**EGO, Event Booking**](https://github.com/Youssef-Ashraf2099/EGO) | Event management platform with role-based access and real-time booking. *(team project)* | MERN |
-
-### 🧪 Research
-**Bachelor thesis: Measuring Interference Between Co-Loaded Agent Skills.** A controlled experiment of about 7,000 trials across 5 LLMs and 7 benchmarks, run in isolated Docker containers by a resumable Python pipeline. *(Code is private while the thesis is in progress.)*
+- 🎓 Final-year Software Engineering @ German International University, Cairo
+- 🔭 Working on my thesis: how **LLM coding agents** behave with co-loaded skills
+- 💼 **Open to a 5-month internship from Feb 2027** and junior backend roles
+- 🏆 ECPC national finalist · 500+ problems solved
+- 💬 Ask me about NestJS, Kafka, microservices, or competitive programming
 
 ### 🛠️ Tech
-**Languages:** TypeScript · JavaScript · Python · Java · C++
-**Backend:** Node.js · NestJS · Express · GraphQL · Kafka · Socket.io
-**Data:** PostgreSQL · MongoDB · Prisma · Firebase
-**Infra & tools:** Docker · AWS · Railway · Git
-**Frontend & mobile:** React · Next.js · Flutter
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,express,graphql,kafka,postgres,mongodb,prisma,docker,aws&perline=12" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,python,java,cpp,git,github&perline=12" />
+</p>
 
-### 🏆 Competitive programming
-ECPC national finalist (top 150 of 2000+ teams) · 500+ problems solved on [Codeforces](https://codeforces.com/profile/Abdullah-Mahmoud) and [LeetCode](https://leetcode.com/u/Abdullah557/)
-
-### 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/abdullah-msalama) · [Portfolio](https://abdullahporto.pages.dev/) · abdullahmahmoud5577@gmail.com
+### 🚀 Featured
+| | |
+|---|---|
+| [**StudyBuddy**](https://github.com/MahmoudGhoraba/StudyBuddy) | 7 microservices · GraphQL gateway · Kafka · 99% faster matching |
+| [**ARCANA**](https://github.com/The-United-Legend-Tech-Group/Arcana) | DDD HR system · payroll engine · RBAC |
+| [**MS-COCO Captioning**](https://github.com/Abdullah-Mahmoud557/MS-COCO-Image-Captioning) | ResNet50 + GRU · beam search |
+| [**Wanderly**](https://github.com/MahmoudGhoraba/Wanderly) | Flutter travel app · Gemini AI guide |
