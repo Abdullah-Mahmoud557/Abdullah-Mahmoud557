@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Abdullah Mahmoud</h1>
-<h3 align="center">Backend Engineer · Distributed Systems · LLM Agents</h3>
+<h3 align="center">Software Engineer · Competitive Programming · LLM Agents</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abdullah-msalama"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -10,7 +10,7 @@
 
 - 🎓 Final-year Software Engineering @ German International University, Cairo
 - 🔭 Working on my thesis: how **LLM coding agents** behave with co-loaded skills
-- 💼 **Open to a 5-month internship from Feb 2027** and junior backend roles
+- 💼 **Open to internships** and junior software engineering roles
 - 🏆 ECPC national finalist · 500+ problems solved
 - 💬 Ask me about NestJS, Kafka, microservices, or competitive programming
 
@@ -19,9 +19,3 @@
   <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,express,graphql,kafka,postgres,mongodb,prisma,docker,aws&perline=12" /><br/>
   <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,python,java,cpp,git,github&perline=12" />
 </p>
-
-### 🚀 Featured
-- [**StudyBuddy**](https://github.com/MahmoudGhoraba/StudyBuddy): 7 microservices · GraphQL gateway · Kafka · 99% faster matching
-- [**ARCANA**](https://github.com/The-United-Legend-Tech-Group/Arcana): DDD HR system · payroll engine · RBAC
-- [**MS-COCO Captioning**](https://github.com/Abdullah-Mahmoud557/MS-COCO-Image-Captioning): ResNet50 + GRU · beam search
-- [**Wanderly**](https://github.com/MahmoudGhoraba/Wanderly): Flutter travel app · Gemini AI guide
