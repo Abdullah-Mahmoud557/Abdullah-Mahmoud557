@@ -21,9 +21,7 @@
 </p>
 
 ### 🚀 Featured
-| | |
-|---|---|
-| [**StudyBuddy**](https://github.com/MahmoudGhoraba/StudyBuddy) | 7 microservices · GraphQL gateway · Kafka · 99% faster matching |
-| [**ARCANA**](https://github.com/The-United-Legend-Tech-Group/Arcana) | DDD HR system · payroll engine · RBAC |
-| [**MS-COCO Captioning**](https://github.com/Abdullah-Mahmoud557/MS-COCO-Image-Captioning) | ResNet50 + GRU · beam search |
-| [**Wanderly**](https://github.com/MahmoudGhoraba/Wanderly) | Flutter travel app · Gemini AI guide |
+- [**StudyBuddy**](https://github.com/MahmoudGhoraba/StudyBuddy): 7 microservices · GraphQL gateway · Kafka · 99% faster matching
+- [**ARCANA**](https://github.com/The-United-Legend-Tech-Group/Arcana): DDD HR system · payroll engine · RBAC
+- [**MS-COCO Captioning**](https://github.com/Abdullah-Mahmoud557/MS-COCO-Image-Captioning): ResNet50 + GRU · beam search
+- [**Wanderly**](https://github.com/MahmoudGhoraba/Wanderly): Flutter travel app · Gemini AI guide
