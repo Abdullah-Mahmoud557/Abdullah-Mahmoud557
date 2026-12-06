@@ -16,6 +16,8 @@
 
 ### 🛠️ Tech
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,express,graphql,kafka,postgres,mongodb,prisma,docker,aws&perline=12" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,python,java,cpp,git,github&perline=12" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java,cpp,cs,html,css,react,nextjs,vue,flutter&perline=12" /><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,dotnet,graphql,kafka,postgres,mysql,mongodb,prisma,jest,cypress&perline=12" /><br/>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,linux,git,github,postman,figma,tensorflow,pytorch,sklearn,opencv&perline=12" /><br/>
+  <sub>Also: SQL Server · React Native · Pandas · Seaborn</sub>
 </p>
